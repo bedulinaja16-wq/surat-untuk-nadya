@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Surat Cinta Untuk Nadya 🤍</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #1a0b2e 0%, #3d1354 40%, #7a1f5c 80%, #c23868 100%);
+    background-size: 300% 300%;
+    animation: bgMove 15s ease infinite;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+    overflow-x: hidden;
+    position: relative;
+  }
+
+  @keyframes bgMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  /* Efek Bintang & Hati Melayang */
+  .floating {
+    position: fixed;
+    top: -10vh;
+    pointer-events: none;
+    z-index: 1;
+    animation: floatDown linear infinite;
+    opacity: 0.8;
+    filter: drop-shadow(0 0 5px rgba(255,192,203,0.6));
+  }
+
+  @keyframes floatDown {
+    0% { transform: translateY(-10vh) rotate(0deg); opacity: 0; }
+    10% { opacity: 1; }
+    90% { opacity: 1; }
+    100% { transform: translateY(110vh) rotate(360deg); opacity: 0; }
+  }
+
+  /* Kartu Surat */
+  .letter-card {
+    position: relative;
+    z-index: 10;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 24px;
+    padding: 30px 25px;
+    max-width: 500px;
+    width: 100%;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    color: #fff;
+    text-align: center;
+    animation: popUp 0.8s cubic-bezier(0.2, 0.9, 0.3, 1.2) both;
+  }
+
+  @keyframes popUp {
+    from { opacity: 0; transform: translateY(30px) scale(0.95); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+  }
+
+  .title {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2.5rem;
+    color: #ffb3d4;
+    margin-bottom: 10px;
+    text-shadow: 0 2px 10px rgba(255, 105, 180, 0.5);
+  }
+
+  .divider {
+    width: 60px;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, #ff8ec0, transparent);
+    margin: 0 auto 20px auto;
+    border-radius: 3px;
+  }
+
+  .message-text {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin-bottom: 18px;
+    text-align: left;
+    color: #fce4ec;
+  }
+
+  .message-text strong {
+    color: #fff;
+    font-weight: 600;
+  }
+
+  /* Tombol Minta Maaf */
+  .btn-forgive {
+    background: linear-gradient(135deg, #ff6fae, #e6388e);
+    color: white;
+    border: none;
+    border-radius: 50px;
+    padding: 16px 30px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    font-family: 'Poppins', sans-serif;
+    margin-top: 15px;
+    cursor: pointer;
+    width: 100%;
+    box-shadow: 0 10px 25px rgba(230, 56, 142, 0.6);
+    transition: transform 0.2s, box-shadow 0.2s;
+    animation: pulseBtn 2s infinite;
+  }
+
+  .btn-forgive:hover {
+    transform: scale(1.05) translateY(-3px);
+    box-shadow: 0 15px 30px rgba(230, 56, 142, 0.8);
+  }
+
+  @keyframes pulseBtn {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.03); }
+  }
+
+  /* Layar Akhir (Setelah Dipencet) */
+  .final-screen {
+    display: none;
+    animation: fadeIn 1s ease;
+  }
+
+  .final-screen h2 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2.8rem;
+    color: #ffb3d4;
+    margin-bottom: 15px;
+    text-shadow: 0 2px 15px rgba(255,105,180,0.8);
+  }
+
+  .final-screen p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #fff;
+  }
+
+  .final-screen .emoji-big {
+    font-size: 2rem;
+    margin-top: 20px;
+    display: block;
+    animation: heartbeat 1.5s infinite;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+  }
+
+  @keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    25% { transform: scale(1.2); }
+    40% { transform: scale(1); }
+    60% { transform: scale(1.15); }
+  }
+
+  /* Efek Ledakan Hati */
+  .burst-heart {
+    position: fixed;
+    pointer-events: none;
+    z-index: 99;
+    animation: burstUp 2s ease-out forwards;
+  }
+
+  @keyframes burstUp {
+    0% { transform: translateY(0) scale(0.5); opacity: 1; }
+    100% { transform: translateY(-100vh) scale(1.5); opacity: 0; }
+  }
+</style>
+</head>
+<body>
+
+<div id="particles"></div>
+
+<main class="letter-card" id="card">
+  <div id="content-area">
+    <h1 class="title">Untuk Nadya Tersayang</h1>
+    <div class="divider"></div>
+
+    <!-- PESAN DARI FATTah -->
+    <div class="message-text">
+      <p>Sayang, maafin aku jika aku selalu berbuat salah sama kamu. Jujur saja, aku takut kehilanganmu, sayang. Kalo kamu hilang dari kehidupan aku, aku akan menangis setiap hari, galau setiap hari, sayang.</p><br>
+      
+      <p>Aku selalu salah ya sayang jadi cowo? Kaga pernah berbuat, kaga salah sedikitpun yang bikin kamu curiga sama aku. Maafin aku ya sayang kalo kamu sudah muak sama kelakuan aku.</p><br>
+      
+      <p>Kamu boleh marah kok, sayang. Boleh kaga chat dulu, sayang. Aku ikhlas menerimanya. Tapi jika kamu marah dan kamu masih mau maafin aku karena kamu orangnya gaenakan kalo kaga chatan sama aku, gapapa sayang. Chat lagi aja sayang.</p><br>
+      
+      <p>Aku selalu salah jika aku datang di kehidupan kamu. Selalu berbuat berantakan ketika sudah berdiri kokoh oleh perjuangan kamu, tetapi aku malah menghancurkannya dengan tanpa rasa tidak malu.</p><br>
+      
+      <p>Kalo kamu mau masih sama aku, maafin aku. Kaga mau maafin tapi mau masih chatan, gapapa sayang. Chatan saja sama aku, sayang.</p><br>
+      
+      <p>Jujur saja, aku akan lebih teliti, sayang. Aku akan berubah semuanya, sayang, demi kamu sayang.</p><br>
+      
+      <p>Okeyyy, maafin aku ya sayang sekali lagi. Maafin cowo kamu, <strong>Abdul Fattah Nur Fachrizi</strong> ya, princes kecilku, kesayanganku, duniaku, dede kecilku, tercinta...</p><br>
+      
+      <p style="text-align: center; font-size: 1.1rem; color: #ffb3d4;">
+        Muahhhhhh muahhhhhh muahhhhhh muahhhhhh muahhhhhh muahhhhhh!<br>
+        Okeyyy, I LOVE YOU dedeku tersayang...<br><br>
+        <strong style="font-size: 1.3rem; color: #fff;">NADYA AURELIA KASIH BERLIAN</strong>
+      </p>
+      
+      <div style="text-align: center; font-size: 1.5rem; margin-top: 15px;">
+        🤍🤍🤍🙆🏻‍♀️🙆🏻‍♀️🙆🏻‍♀️💕💕💕💕🫂🫂🫂💞💞💞💞🤍🤍🤍🤍🤍💋💋💋💋💋😘😘😘😘😘😘😘🙏🏻🙏🏻🙏🏻🙏🏻🙏🏻🙏🏻🙏🏻
+      </div>
+    </div>
+
+    <button class="btn-forgive" id="btnForgive">Klik Kalau Kamu Mau Maafin Fattah 🤍</button>
+  </div>
+
+  <!-- Layar Setelah Dipencet -->
+  <div class="final-screen" id="finalScreen">
+    <h2>Makasih ya, Sayang 🤍</h2>
+    <div class="divider"></div>
+    <p>Makasih ya, Nadya, udah mau baca surat panjang ini dan udah mau maafin Fattah.</p>
+    <p style="margin-top: 15px;">Fattah janji bakal lebih teliti, bakal berubah, dan nggak akan bikin Nadya kecewa lagi.</p>
+    <p style="margin-top: 15px; font-weight: 600; color: #ffb3d4;">Fattah sayang banget sama Nadya. Jangan pergi ya... 🥺</p>
+    <span class="emoji-big">🤍🫂💋</span>
+  </div>
+</main>
+
+<script>
+  // Bikin Efek Hati & Bintang Melayang di Background
+  const particlesContainer = document.getElementById('particles');
+  const emojis = ['🤍', '💖', '✨', '🌸', '💕', '🫂'];
+  
+  for (let i = 0; i < 25; i++) {
+    const p = document.createElement('div');
+    p.className = 'floating';
+    p.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+    p.style.left = Math.random() * 100 + 'vw';
+    p.style.fontSize = (12 + Math.random() * 20) + 'px';
+    p.style.animationDuration = (10 + Math.random() * 15) + 's';
+    p.style.animationDelay = (-Math.random() * 20) + 's';
+    particlesContainer.appendChild(p);
+  }
+
+  // Fungsi Ledakan Hati
+  function burst() {
+    const burstEmojis = ['🤍', '💖', '💕', '✨', '😘', '🫂', '💋'];
+    for (let i = 0; i < 50; i++) {
+      const h = document.createElement('div');
+      h.className = 'burst-heart';
+      h.textContent = burstEmojis[Math.floor(Math.random() * burstEmojis.length)];
+      h.style.left = Math.random() * 100 + 'vw';
+      h.style.top = (70 + Math.random() * 30) + 'vh';
+      h.style.fontSize = (15 + Math.random() * 25) + 'px';
+      h.style.animationDelay = (Math.random() * 0.5) + 's';
+      document.body.appendChild(h);
+      setTimeout(() => h.remove(), 2500);
+    }
+  }
+
+  // Aksi Tombol
+  const btnForgive = document.getElementById('btnForgive');
+  const contentArea = document.getElementById('content-area');
+  const finalScreen = document.getElementById('finalScreen');
+
+  btnForgive.addEventListener('click', () => {
+    // Efek ledakan hati
+    burst();
+    setTimeout(burst, 400);
+    setTimeout(burst, 800);
+
+    // Sembunyikan pesan, munculkan layar akhir
+    contentArea.style.display = 'none';
+    finalScreen.style.display = 'block';
+  });
+</script>
+</body>
+</html>
